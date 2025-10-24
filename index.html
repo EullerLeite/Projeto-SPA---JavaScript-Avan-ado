@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SPA - Atividade JS Avançado</title>
+  <link rel="stylesheet" href="./assets/css/base.css" />
+  <!-- Framework: Vue 3 (integração solicitada) -->
+  <script defer src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+</head>
+<body>
+  <!-- Layout fixo (navbar + container) -->
+  <header class="navbar">
+    <nav>
+      <a href="#/">Home</a>
+      <a href="#/form">Formulário</a>
+    </nav>
+  </header>
+
+  <main id="app"><!-- SPA injeta as views aqui --></main>
+
+  <footer class="footer">
+    <small>SPA Exemplo • JS Módulos • LocalStorage • Validação • Vue</small>
+  </footer>
+
+  <!-- Módulo raiz -->
+  <script type="module" src="./assets/js/main.js"></script>
+</body>
+</html>
